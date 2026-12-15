@@ -2,6 +2,8 @@
 
 Python toolkit for translating Morse code and analyzing word frequencies and positions in decoded messages.
 
+**[▶ Try the live demo](https://angks.github.io/DSAA_CA1/)**
+
 Built for ST1507 Data Structures & Algorithms. Run `python main.py` from the repository root and select an operation from the menu.
 
 - **Encode** converts text into Morse code.
